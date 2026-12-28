@@ -1,0 +1,4 @@
+Pillow>=11.3,<14
+google-auth>=2.40,<3
+requests>=2.32,<3
+PyMuPDF>=1.26,<2

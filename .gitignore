@@ -1,0 +1,7 @@
+public/
+.processed-cache/
+__pycache__/
+.env
+*credentials*.json
+*service-account*.json
+publish-manifest.json
